@@ -120,6 +120,9 @@
   .card svg{flex:none}
   h3{margin:0;font:600 22px/1.3 var(--display)}
   .card p{margin:0;font-size:15px;line-height:1.55;color:var(--text-soft)}
+  .status{align-self:flex-start;padding:2px 10px;border-radius:999px;border:1px solid var(--line-strong);font:12px/1.5 var(--mono);color:var(--text-soft)}
+  .status.now{color:var(--signal-text);border-color:var(--signal-text)}
+  .alpha{margin:14px 0 0;font:14px/1.5 var(--mono);color:var(--text-soft)}
 
   /* CTA panel */
   .cta{padding:0 0 96px}
@@ -154,34 +157,27 @@
     html{scroll-behavior:auto}
     *,*::before,*::after{transition:none!important;animation:none!important}
   }
-  .adnote{margin:-24px 0 0;padding:0 0 40px;max-width:760px;font-size:13px;line-height:1.6;color:var(--text-muted)}
-  .adnote a{color:var(--text-muted);text-decoration:underline;text-underline-offset:3px}
-  .adnote a:hover{color:var(--signal-text)}
 </style>
-<meta name="google-adsense-account" content="ca-pub-1256414073678403">
-<script src="/ads-config.js"></script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1256414073678403"
-     crossorigin="anonymous"></script>
 </head>
 <body>
-<a data-google-vignette="false" class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bg" aria-hidden="true"></div>
 
 <header class="top">
   <div class="wrap">
-    <a data-google-vignette="false" class="brand" href="#top" aria-label="Holdfast home">
+    <a class="brand" href="#top" aria-label="Holdfast home">
       <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="14" r="6" fill="none" stroke="#3DF5C8" stroke-width="5"/><path d="M32 20 V40 M32 40 C32 46 24 48 15 53 M32 40 V55 M32 40 C32 46 40 48 49 53" stroke="#3DF5C8" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
       <span>holdfast</span>
     </a>
     <nav aria-label="Main">
       <ul>
-        <li><a data-google-vignette="false" href="#features">Features</a></li>
-        <li><a data-google-vignette="false" href="#crypto">Crypto</a></li>
-        <li><a data-google-vignette="false" href="#selfhost">Self-host</a></li>
-        <li><a data-google-vignette="false" href="#early-access">Early access</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#crypto">Crypto</a></li>
+        <li><a href="#selfhost">Self-host</a></li>
+        <li><a href="#early-access">Early access</a></li>
       </ul>
     </nav>
-    <a data-google-vignette="false" class="btn btn-outline" href="https://github.com/holdfast-finance">
+    <a class="btn btn-outline" href="https://github.com/holdfast-finance">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
       GitHub
     </a>
@@ -192,10 +188,11 @@
   <section id="top" class="hero">
     <div class="pill"><span class="dot" aria-hidden="true"></span>Open source · AGPL-3.0 · self-hosted · in development</div>
     <h1>Every account.<br>One root. <span class="accent">Your server.</span></h1>
-    <p class="lead">Banks, cards, 401(k), HSA, brokerage and crypto — with hardware-wallet self-custody, honest forecasts and a private AI advisor that never leaves your hardware.</p>
-    <div class="ctas google-auto-ads-ignore">
-      <a data-google-vignette="false" class="btn btn-lg btn-primary" href="mailto:hello@holdfastfinance.app?subject=Holdfast%20early%20access">Get early access</a>
-      <a data-google-vignette="false" class="btn btn-lg btn-secondary" href="https://github.com/holdfast-finance">Follow on GitHub</a>
+    <p class="lead">Banks, cards, 401(k), HSA, brokerage and crypto in one place, on your own server. Hardware-wallet self-custody, honest forecasts and a private AI advisor that never leaves your hardware are planned.</p>
+    <p class="alpha">Alpha. Not ready for real financial data yet. Each card below says what is being built now and what is planned.</p>
+    <div class="ctas">
+      <a class="btn btn-lg btn-primary" href="mailto:hello@holdfastfinance.app?subject=Holdfast%20early%20access">Get early access</a>
+      <a class="btn btn-lg btn-secondary" href="https://github.com/holdfast-finance">Follow on GitHub</a>
     </div>
     <div class="cmd" role="group" aria-label="Self-host command"><span class="ps">$</span> docker compose up -d <b>holdfast</b></div>
   </section>
@@ -209,12 +206,12 @@
           <svg height="70" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 58 C40 54 60 46 100 48 C140 50 160 34 200 30 C240 26 260 16 300 10 L300 70 L0 70 Z" fill="rgba(61,245,200,0.12)"/><path d="M0 58 C40 54 60 46 100 48 C140 50 160 34 200 30 C240 26 260 16 300 10" fill="none" stroke="#3DF5C8" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
         </div>
         <div class="tile">
-          <div class="tile-label">90-day cash forecast</div>
+          <div class="tile-label">90-day cash forecast · planned</div>
           <svg height="96" viewBox="0 0 300 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C60 44 120 38 180 40 C230 42 260 30 300 26 L300 66 C260 72 230 76 180 74 C120 72 60 62 0 56 Z" fill="rgba(123,97,255,0.22)"/><path d="M0 53 C60 52 120 55 180 57 C230 58 260 48 300 46" fill="none" stroke="#B3A6FF" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
           <div class="tile-note">P10 – P90 band · backtested</div>
         </div>
         <div class="tile">
-          <div class="tile-label">Advisor · runs locally</div>
+          <div class="tile-label">Advisor · runs locally · planned</div>
           <p class="quote">“You have room to add to your HSA this year. Want me to model the tax impact?”</p>
           <span class="chip">Model it</span>
         </div>
@@ -231,52 +228,57 @@
       <li class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DF5C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M2 21h20M12 3l9 5H3z"/></svg>
         <h3>Banks &amp; cards</h3>
+        <span class="status now">In development</span>
         <p>Plaid with your own keys, or SimpleFIN. Sync health you can actually see, and full history imported from statements.</p>
       </li>
       <li class="card" id="crypto">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B3A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9 7h6M12 14v3"/><circle cx="12" cy="12" r="0.5"/></svg>
         <h3>Crypto &amp; cold storage</h3>
+        <span class="status">Planned</span>
         <p>Exchanges via read-only keys. Ledger, Trezor, Coldcard, Jade and Keystone over USB, QR or microSD. Keys never touch the server.</p>
       </li>
       <li class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DF5C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 3 8-8"/><path d="M14 7h6v6"/></svg>
         <h3>Forecasts that show their work</h3>
+        <span class="status">Planned</span>
         <p>Cash-flow bands, what-if scenarios and published backtest accuracy. Free, not a premium tier.</p>
       </li>
       <li class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B3A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a7 7 0 0 0-4 12.7V19h8v-3.3A7 7 0 0 0 12 3z"/><path d="M10 22h4"/></svg>
         <h3>Private AI advisor</h3>
+        <span class="status">Planned</span>
         <p>Bring your own model: Claude, a local model via Ollama, or any compatible endpoint. Redacted, read-only, every tool call visible.</p>
       </li>
       <li class="card">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DF5C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
         <h3>Taxes, year-round</h3>
+        <span class="status">Planned</span>
         <p>Optional self-host module: relief scanner, crypto cost basis per wallet, 1099-DA reconciliation and a filing-ready package.</p>
       </li>
       <li class="card hi" id="selfhost">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3DF5C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="7" rx="2"/><rect x="2" y="13" width="20" height="7" rx="2"/><path d="M6 7.5h.01M6 16.5h.01"/></svg>
         <h3>Runs on your metal</h3>
-        <p>Docker on a home server, Unraid or Umbrel. Private behind Tailscale on your own domain. Installable on your phone.</p>
+        <span class="status now">In development</span>
+        <p>Docker on a home server, Unraid or Umbrel. Planned: private access behind Tailscale on your own domain, and an app you can install on your phone.</p>
       </li>
     </ul>
   </section>
 
   <section id="early-access" class="cta" aria-labelledby="cta-h">
-    <div class="panel google-auto-ads-ignore">
+    <div class="panel">
       <h2 id="cta-h">Hold fast.</h2>
       <p>Free forever to self-host. Your data never leaves your server unless you send it.</p>
-      <a data-google-vignette="false" class="btn btn-lg btn-primary" href="mailto:hello@holdfastfinance.app?subject=Holdfast%20early%20access">Get early access</a>
-      <p class="fine">Holdfast is in development. Write to us and we’ll tell you when it’s ready to run.</p>
+      <a class="btn btn-lg btn-primary" href="mailto:hello@holdfastfinance.app?subject=Holdfast%20early%20access">Get early access</a>
+      <p class="fine">Holdfast is in development. Write to us and we’ll send one email when it can run with real accounts. Nothing else.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap"><div class="foot">
-    <span>holdfast · AGPL-3.0 · <a data-google-vignette="false" href="mailto:hello@holdfastfinance.app">hello@holdfastfinance.app</a></span>
+    <span>holdfast · AGPL-3.0 · <a href="mailto:hello@holdfastfinance.app">hello@holdfastfinance.app</a></span>
     <span>Not a bank. Not a CPA. Your software, your data.</span>
   </div></div>
-  <div class="wrap"><p class="adnote" id="ads">This website shows ads from Google, which help fund Holdfast's development. Google and its partners may use cookies to show and measure them. See <a data-google-vignette="false" href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>. The Holdfast app itself has no ads and never shares household or financial data with advertisers.</p></div>
 </footer>
 </body>
 </html>
